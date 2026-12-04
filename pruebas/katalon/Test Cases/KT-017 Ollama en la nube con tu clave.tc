@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Con la clave de ollama.com la IA corre en la nube: traduce y crea los ejemplos sin usar la PC.</description>
+   <name>KT-017 Ollama en la nube con tu clave</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>20be06c0-2de2-5cbb-b155-a0553e23c1a4</testCaseGuid>
+</TestCaseEntity>

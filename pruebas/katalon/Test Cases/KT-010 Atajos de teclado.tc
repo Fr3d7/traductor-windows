@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Ctrl + Enter traduce y Alt + N empieza una traducción nueva.</description>
+   <name>KT-010 Atajos de teclado</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>4af5323e-0f30-5a73-a26c-190852feb4f6</testCaseGuid>
+</TestCaseEntity>

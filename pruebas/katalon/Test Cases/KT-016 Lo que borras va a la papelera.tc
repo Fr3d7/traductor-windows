@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Borrar una traducción la manda a la papelera; desde ahí se restaura.</description>
+   <name>KT-016 Lo que borras va a la papelera</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>f9ab12a6-93fb-5cfe-9d56-4271752cc1a2</testCaseGuid>
+</TestCaseEntity>

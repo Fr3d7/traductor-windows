@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Al traducir, muestra la forma de libro y cómo lo dicen los nativos de EE. UU.</description>
+   <name>KT-013 Basico y avanzado</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>968e583c-b772-5d5b-953a-7c2015412191</testCaseGuid>
+</TestCaseEntity>

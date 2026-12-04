@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>La caja de ejemplos llega al borde de abajo y Guatemala es la primera variante del español.</description>
+   <name>KT-011 Caja de ejemplos y Guatemala primero</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>dee6ebed-a521-5b4e-9458-155f9b9ad2ad</testCaseGuid>
+</TestCaseEntity>

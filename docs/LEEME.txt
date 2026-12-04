@@ -1,0 +1,328 @@
+TRADUCTOR · Inglés ⇄ Español
+Versión 1.5.1 para Windows 10 y 11 (64 bits)
+
+CÓMO ABRIRLO
+1. Copia Traductor.exe donde quieras (por ejemplo, en tu Escritorio) y ábrelo con doble clic.
+2. Si Windows muestra «Windows protegió tu PC», haz clic en «Más información» y luego en
+   «Ejecutar de todas formas». Aparece porque el programa no tiene firma digital (ver «FIRMA
+   DIGITAL» abajo). Para que no salga en tu PC: antes de extraer el zip, clic derecho en el zip →
+   Propiedades → marca «Desbloquear» → Aceptar.
+3. Se abre su propia ventana. La primera vez te pide elegir el motor de IA.
+Si ya tenías una versión anterior, cierra el Traductor y reemplaza el archivo: tu historial y
+tus ajustes se conservan. Si Windows dice que el archivo está en uso, ciérralo en el Administrador
+de tareas (Ctrl + Shift + Esc → Traductor → Finalizar tarea). Desde la 1.4.1, si abres la versión
+nueva con la vieja todavía abierta, la nueva igual se abre y te avisa que cierres la otra ventana.
+Para saber qué versión tienes abierta: Ajustes → Tus datos → Versión.
+
+NOVEDADES DE LA 1.5.1
+- Usar tu clave de Ollama es lo más fácil: si el Traductor no tiene un motor listo, la tarjeta de
+  la traducción trae el campo «Pega aquí tu clave de ollama.com» y el botón «Usar». La pegas, pulsas
+  Enter y traduce de una vez, sin instalar Ollama ni descargar modelos. La bienvenida y Ajustes
+  tienen el botón «Tengo una clave de Ollama».
+- Si la clave no sirve (Ollama dice que no es válida), te lo dice ahí mismo y no la guarda.
+- Si ya usabas la IA de tu PC, te avisa una sola vez de esta opción («Usar mi clave»).
+- Con Ollama en la nube, «Actualizar» ya no descarga modelos para tu PC ni marca como error que
+  Ollama no esté instalado: no hace falta.
+- Si la IA devuelve tu texto sin traducir (le pasa a gemma3:1b, que es muy pequeño), ya no se
+  muestra como traducción: se queda la de Edge y te avisa, o, sin Edge, te dice que uses gemma3:4b
+  o la nube. Lo mismo con el botón ✦ junto a la traducción, que traduce otra vez con la IA en vez
+  de Edge (al pasar el mouse dice con qué modelo).
+- Ajustes dice claro que ningún modelo de la nube es gratis (Ollama cobra por uso), pone arriba los
+  buenos y baratos para traducir (gemma4, gpt-oss) y avisa si eliges uno que cuesta varias veces
+  más por traducción.
+
+¿POR QUÉ EN TU PC ES GRATIS Y EN LA NUBE NO?
+En tu PC, el modelo lo corre tu procesador: Ollama es gratuito y de código abierto, y los modelos
+(como Gemma de Google) se descargan gratis; solo pagas tu luz. En la nube, el modelo corre en las
+tarjetas de video de Ollama, que cuestan; por eso cobra por uso, y por eso es mucho más rápido.
+Si quieres gratis: usa gemma3:4b en tu PC (unas 3 veces más rápido que gemma3:12b sin tarjeta de
+video). Si quieres rápido y sin descargar nada: Ollama en la nube con unos dólares de saldo.
+
+NOVEDADES DE LA 1.5.0
+- Ollama en la nube: nuevo motor de IA. En Ajustes → Motor de IA elige «Ollama en la nube · con tu
+  clave», pega la clave de API de tu cuenta de ollama.com (Settings → Keys) y listo: la IA corre en
+  los servidores de Ollama, responde en segundos y no descarga nada ni usa tu procesador. Usa
+  gemma4:31b (de Google, como los de tu PC pero mucho más grande); puedes elegir otro de la lista.
+  El traductor de Edge sigue dando la traducción al instante y la nube la ajusta al contexto.
+  Se paga por uso en ollama.com (o con su plan Pro): con Gemma 4, una traducción completa con
+  ejemplos cuesta alrededor de 0.1 ¢ de dólar. Ajustes muestra tu saldo.
+- Si la nube falla (sin internet, sin saldo o la clave ya no sirve) y tienes Ollama con un modelo
+  en tu PC, el Traductor sigue con ese y te avisa una vez. Si la nube está llena, espera un segundo
+  y reintenta sola.
+- Ya no descarga un modelo por elegirlo en la lista: pregunta antes, dice cuánto pesa y, si es
+  TranslateGemma, explica que es otro modelo aparte del principal (no viene dentro de gemma3:12b).
+  Si ya tienes un modelo, se usa sin descargar nada.
+- La IA de tu PC va más rápido:
+  · la forma de la respuesta que va en cada pedido ocupa hasta 70 % menos (la PC lee todo el
+    pedido antes de contestar, y en un procesador eso tarda);
+  · los ejemplos y «Básico y avanzado» aparecen uno por uno mientras la IA los escribe;
+  · mientras no haces nada, la IA lee de antemano las instrucciones de la traducción con contexto;
+  · el modelo se queda cargado una hora (volver a cargar uno de 8 GB tarda);
+  · en una PC lenta ya no se hace un segundo pedido por un par de ejemplos repetidos.
+- Ajustes → Motor de IA dice qué tan rápido va tu modelo (palabras por segundo y si usa solo el
+  procesador). Si es uno grande y va lento, recomienda gemma3:4b (unas 3 veces más rápido) o la nube.
+
+NOVEDADES DE LA 1.4.1
+- Mientras la IA trabaja ya no se escribe nada: «Básico y avanzado» y los ejemplos muestran solo
+  la forma de lo que viene, sin «Buscando cómo lo dicen los nativos…» ni «Creando ejemplos…».
+- Más rápido: la corrección de lo que escribes va en el mismo pedido de la traducción con
+  contexto (un viaje menos a la IA de tu PC).
+- La versión nueva ya no queda escondida detrás de la vieja: antes, si la ventana anterior seguía
+  abierta, el Traductor nuevo mostraba la ventana del viejo. Ahora le pide que se cierre (desde
+  esta versión en adelante) o, si es una versión anterior a la 1.4.1, se abre en otro puerto y
+  avisa que cierres la ventana vieja.
+- Ajustes → Tus datos muestra la versión.
+
+NOVEDADES DE LA 1.4.0
+- Traducción con contexto: el traductor de Edge sigue dando su versión al instante, pero traduce
+  palabra por palabra. Unos segundos después la IA de tu PC traduce el mismo texto cuidando el
+  contexto: modismos por su equivalente («Beat around the bush» → «Andarse con rodeos», no «Anda
+  por las ramas»), la persona («Died In Your Arms» → «Morí en tus brazos»: con «you/your» casi
+  siempre habla «yo»), el género y el número, los tiempos verbales y la gramática, y tu español.
+  Si su traducción sale distinta, reemplaza sola la de Edge; «Ver la de Edge» vuelve a la otra.
+- Sin líneas de estado: ya no salen «Al instante con el traductor de Edge», «Ollama está
+  revisando…» ni «Buscando matices…». Todo pasa igual de rápido por detrás y aparece cuando llega.
+  Para comparar con Ollama a mano, usa el botón con destellos junto a «Copiar».
+- Corrige lo que escribes: si escribes con faltas («helo wrold», «como estas»), se corrige solo,
+  se traduce otra vez y ves qué cambió («Corregí helo wrold → Hello world») con «Deshacer».
+  No toca las mayúsculas de un título ni el texto de las imágenes. Se apaga en Ajustes →
+  Traducción y ejemplos.
+- Papelera: lo que borras del historial ya no se pierde: va a la «Papelera» (abajo en la barra
+  lateral, con cuántas hay). Ahí puedes recuperar las que quieras o borrarlas para siempre: las
+  seleccionadas, las que tienen una palabra (sin importar acentos), las de una fecha (hoy, ayer,
+  últimos 7 o 30 días, hace más de 30 días o entre dos fechas) o todas («Vaciar la papelera»).
+  Borrar para siempre pide un segundo clic. «Borrar todas las traducciones» en Ajustes también
+  las manda a la papelera. Guarda hasta 300; pasado eso se borran las más viejas.
+- Eliminar modelos: en Ajustes → Motor de IA, «Modelos en tu PC» muestra cuánto ocupa cada uno y
+  si está en uso, con «Eliminar» (lo borra del disco, como «ollama rm»; pide un segundo clic).
+- «Básico y avanzado» ordenado: una fila por frase, sin repetir la misma forma básica; las demás
+  formas nativas van en «Otras formas de decirlo», juntas por tono (neutro, informal, coloquial,
+  jerga), cada una con lo que significa y su botón para escucharla.
+- Mientras la IA trabaja, «Básico y avanzado» y los ejemplos dicen «En un momento…» en vez de
+  seguir mostrando la muestra de antes de traducir. La muestra cambia cada vez que abres.
+- Ajustes y la papelera quedan al fondo de la barra lateral, también con la barra plegada.
+- Al maximizar ya no queda una franja abajo: Windows recortaba el alto de la ventana (sobre todo
+  con la barra de tareas escondida, a un costado o en un segundo monitor).
+- Micrófono: «127.0.0.1:47811 quiere usar los micrófonos» es el propio Traductor (tu PC le
+  muestra su ventana a Edge en esa dirección). Lo pide al tocar «Dictar por voz»; ahora el
+  Traductor te avisa antes. Si lo bloqueaste, te ofrece el dictado de Windows (Win + H).
+
+NOVEDADES DE LA 1.3.0
+- Traduce al instante, como Google, en el modo gratis: usa el traductor que trae Edge, un modelo
+  hecho solo para traducir que corre en tu PC. La primera vez Edge lo descarga (necesita internet
+  una sola vez); después funciona sin internet. Mientras se descarga, o si tu Edge no lo tiene,
+  traduce Ollama como antes.
+- Ollama revisa la traducción por detrás: gramática, ortografía, sentido y contexto. Si está bien,
+  verás «Revisada por Ollama: sin errores». Si encuentra algo, te muestra la corrección y qué
+  estaba mal; con «Usar la corrección» la cambias y con «Ver la de Edge» vuelves a la original.
+- «Traducir con Ollama», junto a cada traducción de Edge, la compara con la IA en un clic.
+- Al traducir al español, el traductor de Edge da un español general, sin voseo. Si quieres el
+  español de Guatemala, apaga la traducción de Edge en Ajustes y traduce Ollama.
+- Imágenes: el lector de texto de Windows saca el texto en un momento y se traduce como texto.
+  Si no encuentra texto (una foto, letra a mano), Ollama mira la imagen como antes.
+- Ollama sigue haciendo los ejemplos, «Básico y avanzado» y los matices.
+- Todo se puede apagar en Ajustes → Motor de IA (modo gratis).
+
+NOVEDADES DE LA 1.2.2
+- Traduce más rápido en tu PC: con el modo gratis, el Traductor ahora le pide al modelo solo la
+  traducción y con instrucciones más cortas, así aparece antes. El tipo, las alternativas, las
+  notas y la pronunciación llegan un poco después, junto con los ejemplos (mientras tanto dice
+  «Buscando matices y alternativas…»).
+- Si traduces otra cosa mientras el Traductor todavía prepara «Básico y avanzado» o los ejemplos
+  de lo anterior, ahora lo corta. Antes Ollama terminaba eso primero y la traducción nueva tenía
+  que esperar su turno.
+- Más ejemplos: ahora salen 6 ejemplos por consulta (antes 4). En Ajustes → Traducción y ejemplos
+  → «Ejemplos por consulta» puedes elegir 3, 4, 6 u 8. Con el modo gratis, cada ejemplo de más
+  tarda un poco más en salir: si tu PC va lenta, elige menos.
+
+NOVEDADES DE LA 1.2.1
+- Sin hueco arriba de la ventana: Windows dibujaba una línea blanca encima de la barra de título y
+  entre esa línea y la barra quedaba una franja transparente. Ya no se dibuja: la ventana empieza
+  justo en su barra de título.
+- Maximizar usa toda la pantalla: con el botón verde, con doble clic en la barra o al soltar la
+  ventana arriba del todo, el Traductor llena la pantalla (menos la barra de tareas) sin dejar una
+  franja vacía arriba. El botón verde o arrastrar la barra la devuelven a su tamaño.
+- La barra de idiomas se pliega al bajar: al hacer scroll hacia abajo, la barra con los idiomas,
+  «Actualizar» y la hora se esconde hacia arriba para no tapar lo que lees. Vuelve en cuanto
+  subes un poco o llegas arriba. No se esconde mientras tienes abierto uno de sus menús.
+- La barra de desplazamiento de la derecha ahora es delgada y transparente.
+
+NOVEDADES DE LA 1.2.0
+- «Básico y avanzado»: debajo de la traducción aparece una tarjeta con dos columnas, frase por
+  frase: «Básico» (el inglés de libro de texto) y «Avanzado» (cómo lo dice de verdad la gente en
+  Estados Unidos). Cada fila trae el tono (formal, neutro, informal, coloquial o jerga), una
+  nota corta en español y lo que significa. Ejemplo: «I am very tired.» → «I'm beat.».
+- Sirve en las dos direcciones: si traduces del español, enseña la traducción al inglés; si
+  traduces del inglés, enseña tu propio texto y te dice si ya suena natural.
+- El altavoz junto a cada frase la lee en voz alta. «Otras formas» pide más maneras nativas de
+  decirlo, distintas a las que ya viste.
+- Si en Ajustes → Idiomas eliges «Inglés de Reino Unido», la forma avanzada es la británica.
+- Queda guardado con la traducción: al abrirla desde el historial aparece al instante.
+- Con Ollama se prepara antes que los ejemplos para no poner a tu PC a hacer dos cosas a la vez;
+  con Claude salen juntos. En textos largos solo se analizan las primeras frases.
+- Si no lo quieres ver, apágalo en Ajustes → Traducción y ejemplos.
+
+NOVEDADES DE LA 1.1.3
+- Instalar Ollama con un clic: en Ajustes → Motor de IA, «Instalar Ollama» lo descarga de
+  ollama.com, revisa que sea el instalador oficial (firmado por Ollama Inc.) y lo instala sin
+  pedir permisos de administrador. Si ya lo descargaste, usa el de tu carpeta Descargas, o
+  elígelo tú con «Ya lo descargué: elegir el archivo».
+- Volvió la foto del día de la NASA: la NASA mudó su foto del día a science.nasa.gov y el
+  servicio viejo mandaba su logo con el título «NASA Science». Ahora se usa el servicio nuevo y
+  la foto se baja en alta calidad. Si hoy hay un video, se muestra la foto más reciente. Ya no
+  hace falta clave de la NASA.
+- Tus imágenes de fondo: agrega varias con «Agregar» y quita cualquiera con la ✕ (si fue sin
+  querer, «Deshacer» la vuelve a poner).
+- Solo la barra estilo Apple: ya no existe la opción «Clásica de Windows» (si la habías
+  elegido, vuelve sola la redondeada). La página le dice al Traductor cuánto mide, así la barra
+  de Windows queda oculta también al maximizar o al pasar a otra pantalla.
+- Los idiomas quedan al centro de la ventana, con el botón de intercambiar justo a la mitad, y
+  «atómico» aparece una sola vez.
+- Si una versión anterior había guardado el logo de la NASA como foto del día, se descarta.
+
+NOVEDADES DE LA 1.1.2
+- Ollama se abre solo. Si la app de Ollama no logra arrancar su servidor (pasa en algunas PCs
+  con Windows), el Traductor lo arranca directamente.
+- Si la descarga del modelo no se puede hacer, el Traductor dice en español qué pasó y qué hacer:
+  Ollama muy viejo, sin espacio en el disco, sin internet o bloqueado por un antivirus o proxy,
+  descarga dañada u Ollama cerrado. Antes de bajar los 3.3 GB revisa la versión de Ollama y el
+  espacio libre. «Reintentar» sigue donde se quedó la descarga y «Copiar detalle» copia lo
+  necesario para pedir ayuda.
+- Si prefieres descargar el modelo en PowerShell (ollama pull gemma3:4b), el Traductor lo
+  detecta solo al terminar.
+- Los modelos «cloud» de Ollama (corren en internet y piden cuenta) ya no se eligen solos.
+
+NOVEDADES DE LA 1.1.1
+- Mover la ventana: la ventana sigue al puntero mientras arrastras la barra de título. Si está
+  maximizada, al arrastrarla vuelve a su tamaño normal; si la sueltas arriba del todo, se
+  maximiza, como en Windows. Los bordes y las esquinas cambian el tamaño.
+- El fondo vuelve a ser la foto del día de la NASA (puedes cambiarlo en Ajustes → Fondo).
+- «Tu fondo» copia el fondo que Windows muestra en ese momento, también con Windows Spotlight;
+  antes podía mostrar una imagen vieja que Windows deja guardada.
+
+NOVEDADES DE LA 1.1
+- Barra de título redondeada: esquinas curvas y botones de colores (rojo cierra, amarillo
+  minimiza, verde maximiza). Arrastra la barra para mover la ventana, haz doble clic para
+  maximizarla y usa los bordes para cambiar el tamaño.
+  Si prefieres la barra normal: Ajustes → Ventana → «Clásica de Windows».
+- Fondo: la Foto Astronómica del Día de la NASA, cambia sola cada día. Abajo a la izquierda
+  ves su título; al tocarlo aparece la explicación y un botón para traducirla.
+- Fecha y hora atómica arriba a la derecha, corregida con relojes atómicos (CENAM de México
+  primero, luego NIST, Google, Cloudflare y Windows). Al tocarla ves cuánto va desfasada tu PC.
+- Botón «Actualizar»: revisa en un clic la hora, la foto, Ollama, tus modelos y los modelos de
+  Claude, y aplica todo lo que se puede aplicar solo. Ollama nuevo se instala desde su página.
+- Español de Guatemala primero (voseo en lo informal y vocabulario chapín cuando viene al caso).
+  También puedes elegir México, España o Neutro en Ajustes → Idiomas.
+- La caja de ejemplos llena el espacio hasta abajo y los ejemplos repetidos se descartan solos.
+
+MOTOR GRATIS Y DE CÓDIGO ABIERTO (sin pagar nada)
+1. En Ajustes → Motor de IA pulsa «Instalar Ollama» (gratis y de código abierto). También
+   puedes descargarlo de https://ollama.com/download; al volver, el Traductor lo detecta solo.
+2. Espera a que diga «Ollama conectado».
+3. Pulsa «Descargar el modelo recomendado» (gemma3:4b, unos 3.3 GB). Se descarga una sola vez.
+4. Opcional: en «Traductor especializado» elige translategemma:4b para traducir con más precisión.
+Todo corre en tu PC: no pagas nada y tus textos no salen de tu computadora.
+En una PC sin tarjeta de video dedicada cada traducción tarda varios segundos, y la primera después
+de abrir el Traductor tarda más porque el modelo se carga en la memoria.
+
+OLLAMA EN LA NUBE (con tu clave; lo más fácil y rápido, sin descargar modelos)
+1. Entra a https://ollama.com/settings/keys con tu cuenta de Ollama y crea una clave. Ollama cobra
+   por uso (agrega saldo) o con su plan Pro.
+2. Pégala en el Traductor: en la tarjeta «Configura el motor de IA» (sale si no hay un motor listo)
+   pulsa «Usar», o en Ajustes → Motor de IA elige «Ollama en la nube · con tu clave» y pulsa
+   «Guardar». Se guarda cifrada con tu usuario de Windows y solo se usa para hablar con ollama.com.
+3. Listo: no necesitas instalar Ollama. Ajustes muestra tu saldo y el modelo (gemma4:31b).
+Ojo: la clave de API no es la «clave pública» de Ollama (ssh-ed25519…); esa no sirve aquí.
+Tus textos viajan a ollama.com para traducirse; Ollama dice que no los usa para entrenar sus
+modelos. Si prefieres que nada salga de tu PC, usa el motor gratis.
+
+MOTOR CLAUDE (de pago, el más rápido y preciso)
+1. Crea una clave en https://platform.claude.com/settings/keys y agrega saldo en Billing.
+2. En Ajustes → Motor de IA → Claude, pega la clave. Se guarda cifrada con tu usuario de Windows.
+
+QUÉ HACE
+- Traduce inglés ⇄ español y detecta solo el idioma.
+- Dicta con el micrófono (reconocimiento de voz de Microsoft Edge). Si no funciona, Win + H.
+- Lee en voz alta el texto original y la traducción («Lento» para escuchar despacio).
+- Traduce imágenes: botón de imagen, Ctrl + V para pegarla o arrástrala a la ventana.
+- Da la traducción más precisa con alternativas, notas y pronunciación.
+- En el modo gratis traduce al instante con el traductor de Edge y la IA la ajusta al contexto
+  (la de tu PC o la de Ollama en la nube).
+- Corrige lo que escribes mal (con «Deshacer») y guarda lo que borras en la papelera.
+- Muestra el inglés básico (de libro) y el avanzado (como hablan los nativos) de lo que traduces.
+- Crea ejemplos de uso con contexto, modo y gramática, distintos cada vez.
+- Panel izquierdo plegable con «Nueva traducción», buscador e historial.
+
+ATAJOS
+Ctrl + Enter  traducir          Alt + N  nueva traducción
+Ctrl + B      plegar el panel   Ctrl + V pegar una imagen
+Esc           detener la voz o el dictado
+
+REQUISITOS
+- Windows 10 u 11 de 64 bits con Microsoft Edge (ya viene con Windows).
+- Modo gratis: Ollama, unos 4 GB libres en disco y de preferencia 8 GB de RAM o más.
+- Ollama en la nube: internet y una cuenta de ollama.com con saldo (no necesita Ollama en tu PC).
+- La foto de la NASA y la hora atómica necesitan internet; sin conexión se usa la última foto y
+  el reloj de la PC.
+
+TUS DATOS (solo en esta PC)
+- Preferencias, historial, ejemplos vistos y fotos: %APPDATA%\TraductorVidrio
+- Ventana y registro: %LOCALAPPDATA%\TraductorVidrio
+Para desinstalarlo, borra Traductor.exe y esas dos carpetas.
+
+SI ALGO FALLA
+- Arriba se ven la barra de Windows y la redondeada a la vez: mueve el puntero sobre la ventana
+  o maximízala y restáurala; si sigue igual, ciérrala y ábrela otra vez.
+- Ves una imagen o una franja rara detrás de los paneles: es el fondo; cámbialo en Ajustes → Fondo.
+- «Ollama no está instalado»: pulsa «Instalar Ollama» en Ajustes → Motor de IA (descarga
+  unos 1.5 GB). «Ya lo instalé: buscar otra vez» solo vuelve a revisar si ya está instalado.
+- «Ollama no está abierto»: pulsa «Abrir Ollama» en Ajustes → Motor de IA. Si dice que no
+  arrancó, reinicia la PC; si sigue igual, instala Ollama de nuevo (tus modelos se conservan).
+- No se descarga el modelo: lee el aviso en Ajustes → Motor de IA; dice qué pasó y qué hacer.
+  También puedes abrir PowerShell y escribir:  ollama pull gemma3:4b
+- La traducción tarda mucho: en el modo gratis el modelo trabaja en tu PC y, sin tarjeta de video,
+  cada traducción tarda varios segundos (la primera, más, mientras se carga el modelo). Mira en
+  Ajustes → Motor de IA qué tan rápido va: con gemma3:12b en una PC sin tarjeta de video, gemma3:4b
+  va unas 3 veces más rápido. Con menos ejemplos por consulta tu PC termina antes. Con «Ollama en la
+  nube» o con Claude tarda unos pocos segundos.
+- Te ofrece descargar un modelo que ya tienes: TranslateGemma (translategemma:12b) es otro modelo,
+  aparte de gemma3:12b; no hace falta y con el traductor de Edge encendido no se usa. Pulsa
+  «Cancelar». Si ya empezó, «Cancelar» en la barra de descarga la detiene.
+- «Tu clave de Ollama no es válida»: crea otra en ollama.com → Settings → Keys y pégala en Ajustes.
+  «Se acabó tu saldo de Ollama en la nube»: agrega saldo en ollama.com/settings o cambia al motor
+  gratis.
+- El traductor de Edge no se descarga: en Ajustes → Motor de IA pulsa «Descargar». Si no empieza,
+  cierra y vuelve a abrir el Traductor. Mientras tanto traduce Ollama.
+- Una imagen no se lee con Windows: su lector de texto viene con el idioma de Windows. Si no está,
+  Ollama mira la imagen como antes (tarda más).
+- No se oye la voz: instala voces en Configuración → Hora e idioma → Voz.
+- El micrófono no dicta: acepta el permiso del micrófono («127.0.0.1 quiere usar los micrófonos»
+  es el Traductor) o presiona Win + H.
+- Una traducción de Edge se ve rara (palabra por palabra): espera unos segundos, la IA la ajusta
+  sola. Si está apagado, actívalo en Ajustes → Motor de IA → «Mejorar la traducción de Edge».
+- Borraste una traducción por error: está en la Papelera (abajo en la barra lateral).
+- Para quitar un modelo: Ajustes → Motor de IA → Modelos en tu PC → «Eliminar», o en PowerShell:
+  ollama rm translategemma:4b
+- La foto del día no cambia: pulsa «Actualizar». Si la NASA no responde, se queda la última foto.
+- Registro de errores: %LOCALAPPDATA%\TraductorVidrio\traductor.log
+
+FIRMA DIGITAL (el aviso «Windows protegió tu PC»)
+- El aviso sale porque Traductor.exe no está firmado. Firmarlo necesita un certificado de firma de
+  código a nombre de una persona o empresa verificada (una autoridad como Certum, Sectigo o
+  DigiCert; unos 150 a 300 dólares al año) o la firma de Microsoft (Azure Artifact Signing, por
+  ahora solo para personas de EE. UU. y Canadá y empresas de EE. UU., Canadá, la Unión Europea y
+  el Reino Unido).
+- Aun firmado, Windows muestra el aviso un tiempo a cada versión nueva hasta que gana reputación.
+  Lo único que lo quita desde el primer día es publicarlo en la Microsoft Store.
+- Con un certificado, el programa se firma con:  signtool sign /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 /a Traductor.exe
+
+PRUEBAS
+- «Reporte de pruebas.html»: resultado de todas las pruebas (las de Windows quedan pendientes).
+- codigo-fuente\pruebas\LEEME-PRUEBAS.md: cómo correr Playwright, Selenium, Cypress, Appium
+  y Katalon Studio en tu PC con pruebas\ejecutar_todo.bat.
+
+CÓDIGO FUENTE Y ARQUITECTURA
+La carpeta «codigo-fuente» tiene todo el programa (Go + HTML), sin dependencias externas.
+ARQUITECTURA.md explica la arquitectura y los patrones de diseño.
+Para compilarlo con Go 1.24 o más reciente:
+    go build -trimpath -ldflags "-H=windowsgui -s -w" -o Traductor.exe .

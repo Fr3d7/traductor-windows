@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Con el traductor de Edge la traducción sale al instante; Ollama sigue con los ejemplos.</description>
+   <name>KT-015 Traduce al instante con el traductor de Edge</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>45ccdf78-5ecb-5814-9d46-d3a4b88cc6da</testCaseGuid>
+</TestCaseEntity>

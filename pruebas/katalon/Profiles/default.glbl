@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Direcciones del entorno de pruebas (ver pruebas\windows\iniciar_entorno_pruebas.bat)</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Traductor en modo de pruebas</description>
+      <initValue>'http://127.0.0.1:47900/'</initValue>
+      <name>URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Servicios externos simulados (Claude, Ollama, NASA, GitHub, hora)</description>
+      <initValue>'http://127.0.0.1:9911'</initValue>
+      <name>MOCK</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

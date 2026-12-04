@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>El fondo es la foto del día de la NASA y su explicación se puede traducir.</description>
+   <name>KT-008 Foto del dia de la NASA</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>c72010ab-e353-5659-a722-fe367ec06cdb</testCaseGuid>
+</TestCaseEntity>

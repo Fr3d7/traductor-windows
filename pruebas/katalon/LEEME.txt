@@ -1,0 +1,14 @@
+Proyecto de Katalon Studio del Traductor (17 pruebas de sistema, Web UI)
+
+1. Abre una consola en la carpeta del Traductor y corre:
+      pruebas\windows\iniciar_entorno_pruebas.bat
+2. En Katalon Studio: File > Open Project > elige esta carpeta (pruebas\katalon).
+3. Abre "Test Suites/Suite Traductor" y pulsa Run con Chrome o Edge (Chromium).
+
+Desde la línea de comandos (Katalon Runtime Engine):
+   katalonc -noSplash -runMode=console -projectPath="%CD%\pruebas\katalon\Traductor.prj" ^
+            -testSuitePath="Test Suites/Suite Traductor" -browserType="Edge Chromium" -retry=0
+
+Los objetos se crean al vuelo con selectores CSS (Keywords/traductor/Ayudas.groovy), así que no
+hace falta grabar un repositorio de objetos. Las pruebas usan servicios simulados: los resultados
+son siempre los mismos y no se gasta nada.

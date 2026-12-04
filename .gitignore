@@ -1,0 +1,18 @@
+# Ejecutables (se publican en Releases, no en el código)
+*.exe
+/traductor
+/traductor-linux
+recursos/windows/app.res
+
+# Pruebas: resultados y capturas que se generan al correrlas
+__pycache__/
+.pytest_cache/
+node_modules/
+pruebas/resultados/
+pruebas/caja_negra/playwright/capturas/
+pruebas/cypress/cypress/screenshots/
+pruebas/cypress/cypress/videos/
+pruebas/katalon/Reports/
+pruebas/katalon/bin/
+pruebas/katalon/Libs/
+*.log

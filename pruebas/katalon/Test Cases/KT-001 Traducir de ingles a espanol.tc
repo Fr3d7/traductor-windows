@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Traduce una frase en inglés, detecta el idioma y muestra la traducción natural en español.</description>
+   <name>KT-001 Traducir de ingles a espanol</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>9004ed48-5af7-5d7b-94ae-fcdc288bb930</testCaseGuid>
+</TestCaseEntity>

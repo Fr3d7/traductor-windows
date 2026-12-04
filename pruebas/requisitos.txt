@@ -1,0 +1,5 @@
+pytest>=8
+playwright>=1.48
+pillow>=10
+selenium>=4.20
+Appium-Python-Client>=4

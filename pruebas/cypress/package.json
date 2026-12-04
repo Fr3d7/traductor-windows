@@ -1,0 +1,12 @@
+{
+  "name": "traductor-pruebas-cypress",
+  "private": true,
+  "description": "Pruebas de sistema del Traductor con Cypress (antes: pruebas\\windows\\iniciar_entorno_pruebas.bat)",
+  "scripts": {
+    "pruebas": "cypress run --browser edge",
+    "abrir": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": ">=13"
+  }
+}

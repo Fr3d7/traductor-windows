@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Cada traducción queda en el panel izquierdo y se puede buscar.</description>
+   <name>KT-005 Historial y busqueda</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>ababa919-e75d-55af-b4a2-b27e3a361c78</testCaseGuid>
+</TestCaseEntity>

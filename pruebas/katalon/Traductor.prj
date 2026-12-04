@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+   <description>Pruebas de sistema del Traductor (caja negra y gris) con Katalon Studio. Antes de correr: pruebas\windows\iniciar_entorno_pruebas.bat</description>
+   <defaultProfile>default</defaultProfile>
+   <name>Traductor</name>
+   <tag></tag>
+   <UUID>219a2665-9da1-5dd8-8803-110b0a7ae2b9</UUID>
+   <migratedVersion>5.9.0</migratedVersion>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <sourceContent>
+      <sourceFolderList>
+         <sourceFolderConfiguration>
+            <url>Include/scripts/groovy</url>
+         </sourceFolderConfiguration>
+      </sourceFolderList>
+      <systemFolderList>
+         <systemFolderConfiguration>
+            <url>Include/config</url>
+         </systemFolderConfiguration>
+      </systemFolderList>
+   </sourceContent>
+   <type>WEBUI</type>
+</Project>

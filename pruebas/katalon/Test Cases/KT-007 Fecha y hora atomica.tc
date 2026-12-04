@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>La esquina superior derecha muestra la hora atómica y explica qué tan desfasada está la PC.</description>
+   <name>KT-007 Fecha y hora atomica</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>3629df9f-7e4a-5d82-b745-187e7cb20233</testCaseGuid>
+</TestCaseEntity>

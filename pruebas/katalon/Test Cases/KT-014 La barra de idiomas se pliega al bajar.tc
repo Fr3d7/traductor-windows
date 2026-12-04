@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Al bajar, la barra de idiomas se pliega para no tapar lo que lees; al subir, vuelve.</description>
+   <name>KT-014 La barra de idiomas se pliega al bajar</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>52989860-d988-51be-82b4-5cd3cb1922cd</testCaseGuid>
+</TestCaseEntity>

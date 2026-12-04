@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Traduce una frase en español al inglés.</description>
+   <name>KT-002 Traducir de espanol a ingles</name>
+   <tag>traductor, sistema</tag>
+   <comment></comment>
+   <testCaseGuid>d0906953-b2e8-5f09-8276-d7102b5e41d7</testCaseGuid>
+</TestCaseEntity>
