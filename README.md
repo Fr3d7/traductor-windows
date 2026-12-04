@@ -181,3 +181,7 @@ Lo que demuestra el proyecto:
 ### In English
 
 A Windows desktop translator (English ⇄ Spanish) that understands context: idioms, who is speaking, gender and regional Spanish. It translates instantly with Edge's on-device translator, then an LLM refines the translation within seconds. The LLM can run on your PC (Ollama + Gemma, free and offline), in Ollama's cloud with your API key, or through Claude. It is a single Go executable with no dependencies, a web UI with a glass design, and 478 automated tests across Go, Node, pytest, Playwright, Selenium, Cypress, Appium and Katalon.
+
+---
+
+**Autor · Author:** [Fr3d7](https://github.com/Fr3d7)
